@@ -11,7 +11,7 @@
 - [x] 切换到 PyTorch 2.9.1+cu130，修复旧版 CUDA 12.8 的警告。
 - [x] 导出并验证 ComfyUI 工作流 `Wan2.2-本地图生视频.json` 可被前端读取、转换出正确 API 图（`work/uigraph.json`）。
 - [x] 写好本地出片工具 `work/local/wan.py`（提交、轮询、复制结果、写 manifest、批次续跑）。
-- [x] 建立私有 GitHub 仓库 `Aprilfade/rain-city-ep3` 作为 GPT/本地协作交接。
+- [x] 建立 GitHub 仓库 `Aprilfade/rain-city-ep3` 作为 GPT/本地协作交接，并按用户要求于 2026-12-23 公开。
 
 ## 本阶段新增测试
 
