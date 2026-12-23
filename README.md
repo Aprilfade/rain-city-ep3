@@ -25,6 +25,7 @@
 ## 仓库里有什么
 
 - [`HANDOFF_FOR_GPT.md`](HANDOFF_FOR_GPT.md) — **给 GPT 的交接任务书**（先读这个）
+- [`PROMPT_FOR_GPT.md`](PROMPT_FOR_GPT.md) — 可直接复制发给 GPT 的完整工作提示词
 - [`STATUS.md`](STATUS.md) — 本地工作现状、已验证结果、未完成事项
 - [`docs/`](docs/) — 系列设定、原片时间线、本地 Wan 报告、资产清单
 - [`outputs/`](outputs/) — 前几集的成片、封面、投稿文案，以及 ComfyUI 工作流与启动脚本
