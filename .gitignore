@@ -1,0 +1,27 @@
+# Track only the curated handoff set; the working tree stays local.
+*
+!.gitignore
+!README.md
+!HANDOFF_FOR_GPT.md
+!STATUS.md
+!docs/
+!docs/**
+!outputs/
+!outputs/*.mp4
+!outputs/*.jpg
+!outputs/*.png
+!outputs/*.txt
+!outputs/*.json
+!outputs/*.cmd
+!assets/
+!assets/**
+!examples/
+!examples/**
+!tools/
+!tools/**
+!samples/
+!samples/**
+!workflow/
+!workflow/**
+!ep3/
+!ep3/**
