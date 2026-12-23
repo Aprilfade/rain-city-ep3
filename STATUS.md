@@ -24,7 +24,7 @@
 
 ### `sha_smile_local`（已跑，推荐）
 
-- 首帧：`work/local/stills/rain2_sha_turn.png`（《第二把伞》约 10.5 秒纱雪微笑回头）
+- 首帧：`assets/clean/stills/rain2_sha_turn.png`（《第二把伞》约 10.5 秒纱雪微笑回头）
 - 832×480 / 49 帧 / 24 fps / 24 步 / seed 5600871
 - 耗时 156.3 秒；输出 `samples/sha_smile_local.mp4`（220,676 字节，2.04 秒）与 `samples/sha_smile_local_sheet.jpg`。
 - 结果：首帧本身已是微笑，模型让眼神更柔、轻微垂眼/眨眼，全片脸部与机位稳定，无明显形变；可作为「纱雪温柔回望」的补镜候选。

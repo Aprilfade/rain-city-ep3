@@ -60,7 +60,7 @@
 [
   {
     "name": "sha_smile",
-    "image": "work/local/stills/rain2_sha_turn.png",
+    "image": "assets/clean/stills/rain2_sha_turn.png",
     "prompt": "Cinematic anime game close-up. A young woman ...",
     "negative": "talking, open mouth, ...",
     "width": 832,
@@ -76,7 +76,7 @@
 ]
 ```
 
-可选字段：`prompt_file`、`sampler`、`scheduler`、`weight_dtype`、`out`。`image` 用相对仓库根目录的路径。一次不要排超过 6 条本地 Wan 镜头；每条约 2.5 分钟。若需要新首帧，请写清楚从哪个视频的哪个时间码抽，本地侧会补 `work/local/stills/`。
+可选字段：`prompt_file`、`sampler`、`scheduler`、`weight_dtype`、`out`。`image` 用相对仓库根目录的路径。一次不要排超过 6 条本地 Wan 镜头；每条约 2.5 分钟。若需要新首帧，请写清楚从哪个视频的哪个时间码抽，本地侧会补 `assets/clean/stills/`（同时软链/复制到 `work/local/stills/` 方便运行）。
 
 **Prompt 写法建议**
 
