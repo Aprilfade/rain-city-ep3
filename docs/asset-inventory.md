@@ -42,11 +42,14 @@
 - `test_smile_v2.mp4`、`test_smile_v2_sheet.jpg` — 20 步长提示失败对照
 - `sha_smile_local.mp4`、`sha_smile_local_sheet.jpg` — 微笑首帧测试（推荐）
 - `start_neutral.png` — 中性表情首帧
+- `length/sha_smile_81.mp4`、`length/sha_smile_81_sheet.jpg`、`length/sha_smile_81_last.png` — 3.375 秒稳定长镜头实测
+- `length/sha_smile_121.mp4`、`length/sha_smile_121_sheet.jpg`、`length/sha_smile_121_last.png` — 5.042 秒单镜上限实测（末段轻微漂移）
 
 ## 工具与工作流
 
 - `tools/wan.py` — 本地 Wan 批量提交/等待/保存/清单
 - `tools/test_smile_v2.json`、`tools/test_smile_local.json` — 请求示例
+- `tools/length_81.json`、`tools/length_121.json` — 3.375 秒 / 5.042 秒长镜头请求
 - `workflow/Wan2.2-本地图生视频.json` — UI 工作流，含默认 832×480/49 帧/24 步
 - `workflow/启动本地视频.cmd` — 启动脚本副本
 - `docs/` — 本套说明

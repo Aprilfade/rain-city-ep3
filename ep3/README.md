@@ -8,7 +8,7 @@
 |---|---|---|
 | `script.md` | 第三集定稿剧本：标题、logline、旁白/台词/字幕、分段节奏 | 待 GPT 写 |
 | `storyboard.md` | 带时间码、素材来源、声音、字幕的分镜表 | 待 GPT 写 |
-| `shot_requests.json` | 交给本地 Wan 的出片请求数组（1–6 条，每条 2 秒级） | 待 GPT 写 |
+| `shot_requests.json` | 交给本地 Wan 的出片请求数组（1–6 条，推荐 2–3.4 秒/条，单镜上限 5.04 秒） | 待 GPT 写 |
 | `edit_plan.md` | 剪辑、字幕、音轨、包装、片尾、封面的执行方案 | 待 GPT 写 |
 | `copy.md` | 投稿标题、简介、置顶评论、封面文案、发布备忘 | 待 GPT 写 |
 | `start_frames.md` | 需要本地侧新抽的首帧清单（视频 + 时间码 + 用途） | 有需要时写 |
@@ -29,7 +29,7 @@
 
 ## 本地侧收到后会做什么
 
-- 读取 `shot_requests.json`，按 24 步 / 832×480 / 49 帧 / 24fps 出片；
+- 读取 `shot_requests.json`，按 24 步 / 832×480 / 24fps 出片（默认 49 帧；可指定 81 或 121 帧）；
 - 保存每条原始 MP4 到 `work/local/ep3/NN_name.mp4`，写 `manifest.json`（seed、prompt、耗时、首帧）；
 - 生成 `samples/ep3/NN_name.mp4` 和 `samples/ep3/contact_sheet.jpg`，供 GPT/用户检查；
 - 把需要新抽的首帧从源视频抽出并回填 `assets/clean/stills/`；

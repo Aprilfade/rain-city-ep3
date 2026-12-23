@@ -1,0 +1,17 @@
+[
+  {
+    "name": "sha_smile_121",
+    "image": "assets/clean/stills/rain2_sha_turn.png",
+    "prompt": "Cinematic anime game close-up. A young woman with reddish-brown shoulder-length hair, amber eyes, a navy beret and a white uniform holds a navy umbrella in the rain. She smiles gently toward the camera. She blinks once, slowly and naturally, then opens her eyes and her smile softens. She does not speak; her lips stay closed. A light breeze lifts a few strands of her hair. Tiny raindrops fall around the umbrella. Still camera. Blue rainy street bokeh. Consistent face, smooth subtle motion, warm gentle mood.",
+    "negative": "talking, open mouth, mouth opening, parted lips, teeth, lip movement, speech, singing, laughing, winking, exaggerated expression, head turn, looking away, profile, deformed eyes, cross-eyed, overexposed, oversaturated, captions, artifacts, poor details, low quality, still frame, blur, distortion, horror, glitch, static, bad anatomy, changing camera angle, rapid movement, extra people",
+    "width": 832,
+    "height": 480,
+    "frames": 121,
+    "fps": 24,
+    "steps": 24,
+    "cfg": 4.5,
+    "seed": 5600871,
+    "shift": 5.0,
+    "prefix": "WanLocal/length/sha_smile_121"
+  }
+]
