@@ -147,3 +147,8 @@ non_diegetic_music: None.
 - H3 通过 WanGP 的 Python API 调用：`shared.api.init(root=..., output_dir=...)` → `session.submit_task(settings)` → 迭代 `job.events` → `job.result()`；一条一批、串行执行。本机运行脚本与日志不随仓库公开；本文记录的是稳定可复现的参数与经验。
 - 权重（约 24.5GB）只留本机 D 盘，不进仓库；公开仓库只保留说明文档与已有的小体积样例。
 - 本文不替代 [`local-wan-report.md`](local-wan-report.md)：5B 仍可在需要轻量 2 秒补镜时使用；H3 是质量优先时的主模型。
+
+## 9. 第三集 v3 成片与完整时间线
+
+- 发布包（48.79 秒成片、完整时间线 JSON / MD、封面、投稿文案、字幕、12 张 2K 新图、7 条 H3 输出、混音与 11 句 VO）：[`outputs/ep3-v3/README.md`](../outputs/ep3-v3/README.md)
+- 本文第 2、6 节中的耗时、seed、分辨率和取段均来自这次第三集 v3 的实际生产记录。

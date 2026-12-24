@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: D,Microsoft YaHei,43,&H00FFFFFF,&H00FFFFFF,&H500A0A0A,&H70000000,-1,0,0,0,100,100,1.2,0,1,2.2,1.2,2,40,40,176,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.38,0:00:05.32,D,,0,0,0,,{\fad(80,100)}她总替我留下画面，\N可我，好像从没认真拍过她。
+Dialogue: 0,0:00:05.86,0:00:09.39,D,,0,0,0,,{\fad(80,100)}第一次合照的时候，\N我还总想躲开镜头。
+Dialogue: 0,0:00:09.86,0:00:12.11,D,,0,0,0,,{\fad(80,100)}后来才发现，她也会累。
+Dialogue: 0,0:00:12.56,0:00:14.73,D,,0,0,0,,{\fad(80,100)}所以这次，换我来。
+Dialogue: 0,0:00:16.83,0:00:19.84,D,,0,0,0,,{\fad(80,100)}不用特意去哪儿，\N也不用找什么理由。
+Dialogue: 0,0:00:20.26,0:00:23.01,D,,0,0,0,,{\fad(80,100)}我只想把她平常的样子，\N留下来。
+Dialogue: 0,0:00:24.53,0:00:27.59,D,,0,0,0,,{\fad(80,100)}就像她以前，\N愿意把我放进画面里。
+Dialogue: 0,0:00:28.06,0:00:30.05,D,,0,0,0,,{\fad(80,100)}这一次，我不躲了。
+Dialogue: 0,0:00:32.18,0:00:34.98,D,,0,0,0,,{\fad(80,100)}我想拍的，\N不是什么特别的一天。
+Dialogue: 0,0:00:35.48,0:00:37.31,D,,0,0,0,,{\fad(80,100)}是她认真生活的每一天。
+Dialogue: 0,0:00:39.96,0:00:43.65,D,,0,0,0,,{\fad(80,100)}纱雪，下一张照片——\N这次让我来。

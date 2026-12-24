@@ -13,6 +13,8 @@
 !outputs/*.txt
 !outputs/*.json
 !outputs/*.cmd
+!outputs/ep3-v3/
+!outputs/ep3-v3/**
 !assets/
 !assets/**
 !examples/
