@@ -10,6 +10,7 @@
 - **成片、完整时间线与全部新画面素材**：[`outputs/ep3-v3/`](outputs/ep3-v3/README.md)
   - [`这次换我记录你.mp4`](outputs/ep3-v3/这次换我记录你.mp4) — 48.79 秒 / 1920×1080 / 24fps / 2.35:1 宽银幕 / H.264 + AAC
   - [`这次换我记录你-时间线.json`](outputs/ep3-v3/这次换我记录你-时间线.json) + [`这次换我记录你-时间线.md`](outputs/ep3-v3/这次换我记录你-时间线.md)
+  - 逐镜审片：[`这次换我记录你-联系表-每2秒.jpg`](outputs/ep3-v3/这次换我记录你-联系表-每2秒.jpg)（4000×2708，25 格，t=0,2,…,48s）
   - 新封面、投稿文案、烧录字幕（ASS / SRT）、验收报告、12 张 2K 新图、7 条本地 H3 片段、完整混音与 11 句 VO
 - 本地视频模型报告：[`docs/local-h3-video-report.md`](docs/local-h3-video-report.md)（WanGP + MiniMax H3 的部署、规格、能力与限制）
 - 本版为给官方「雨之城博主养成日记」制作的同人二创（非官方出品）：场景图由即梦 Seedream 5.0 Flash 重新生成，动态镜头由本地 MiniMax H3 重跑，不使用前两集旧镜头。
